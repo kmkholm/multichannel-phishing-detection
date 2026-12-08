@@ -1,0 +1,7 @@
+torch>=2.1
+transformers>=4.48
+sentencepiece
+numpy
+pandas
+openpyxl
+scikit-learn

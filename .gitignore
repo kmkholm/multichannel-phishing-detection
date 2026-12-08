@@ -1,0 +1,10 @@
+data/
+runs/
+*.pt
+*.npz
+*.json
+*.csv
+*.png
+*.pdf
+*.docx
+__pycache__/
